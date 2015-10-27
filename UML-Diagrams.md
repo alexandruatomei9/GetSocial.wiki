@@ -9,3 +9,6 @@
 
 ##Deployment Diagram
 ![](https://cloud.githubusercontent.com/assets/9703831/10766951/9513992c-7ce2-11e5-8c1f-a8079485f14a.png)
+
+##Sequence Diagram
+![](https://cloud.githubusercontent.com/assets/4499126/10772766/4c635e88-7d00-11e5-9aec-08e1ff329119.png)
