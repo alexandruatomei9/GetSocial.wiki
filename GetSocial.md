@@ -8,3 +8,6 @@ Alboaie Lenuta, Frasinaru Cristian, Olariu Florentin
 * Atomei Alexandru: alexandru.atomei@info.uiac.ro
 * Iordache Claudiu: claudiu.iodache@info.uiac.ro
 * Melinte Madalina: mada0melinte@yahoo.com
+
+##Who does what
+Check the Trello Board for task Updates: https://trello.com/b/KgJ7pcBM/getsocial-board
