@@ -2,7 +2,7 @@
 ![](https://cloud.githubusercontent.com/assets/9703831/10766940/85aba38a-7ce2-11e5-8caf-f2449cfed75d.png)
 
 ##Class Diagram
-![](https://cloud.githubusercontent.com/assets/9673241/10771284/993b42b4-7cf8-11e5-9ec0-0d6ece6e31ba.png)
+![](https://cloud.githubusercontent.com/assets/9673241/10771954/41e35462-7cfc-11e5-94b7-e2ed59d8ec66.png)
 
 ##Activity Diagram
 ![](https://cloud.githubusercontent.com/assets/9703831/10766926/6f17509c-7ce2-11e5-9ce7-16835bc25add.png)
